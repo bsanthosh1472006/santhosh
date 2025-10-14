@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Theme Customizer — Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="customizer-app">
+    <aside class="controls">
+      <h2>Theme Customizer</h2>
+
+      <label class="control">
+        <span>Site Title</span>
+        <input id="siteTitle" type="text" placeholder="My Site" />
+      </label>
+
+      <label class="control">
+        <span>Tagline</span>
+        <input id="siteTagline" type="text" placeholder="Just another site" />
+      </label>
+
+      <label class="control">
+        <span>Primary Color</span>
+        <input id="primaryColor" type="color" value="#0066cc" />
+      </label>
+
+      <label class="control">
+        <span>Background Color</span>
+        <input id="bgColor" type="color" value="#ffffff" />
+      </label>
+
+      <label class="control">
+        <span>Header Image URL</span>
+        <input id="headerImage" type="url" placeholder="https://..." />
+      </label>
+
+      <label class="control">
+        <span>Show Sidebar</span>
+        <select id="showSidebar">
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </label>
+
+      <div class="buttons">
+        <button id="resetBtn" class="btn ghost">Reset</button>
+        <button id="exportBtn" class="btn">Export JSON</button>
+      </div>
+
+      <small class="hint">Changes update instantly in the preview.</small>
+    </aside>
+
+    <main class="preview">
+      <header class="site-header">
+        <div class="header-inner">
+          <div class="branding">
+            <h1 class="site-title">My Site</h1>
+            <p class="site-tagline">Just another site</p>
+          </div>
+          <div class="header-image-wrap">
+            <img class="header-image" src="" alt="" />
+          </div>
+        </div>
+      </header>
+
+      <div class="content-area">
+        <article class="content">
+          <h2>Welcome to the Demo</h2>
+          <p>This is a live preview area — change the controls to see instant updates.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi, repellat.</p>
+        </article>
+
+        <aside class="sidebar">
+          <h3>Sidebar</h3>
+          <p>Widget area — hide or show from the controls.</p>
+        </aside>
+      </div>
+
+      <footer class="site-footer">
+        <p>© <span id="footerYear"></span> <span id="footerSiteTitle">My Site</span></p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
