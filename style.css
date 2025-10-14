@@ -1,0 +1,56 @@
+:root{
+  --primary: #0066cc;
+  --bg: #ffffff;
+  --text: #222;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;color:var(--text);background:var(--bg)}
+
+.customizer-app{display:flex;min-height:100vh}
+
+/* Controls */
+.controls{
+  width:320px;
+  padding:20px;
+  border-right:1px solid #eee;
+  background:linear-gradient(180deg,#fafafa,#fff);
+}
+.controls h2{margin:0 0 12px;font-size:18px}
+.control{display:flex;flex-direction:column;margin-bottom:12px}
+.control span{font-size:13px;margin-bottom:6px;color:#555}
+.control input[type="text"], .control input[type="url"], .control select{
+  padding:8px 10px;border:1px solid #ddd;border-radius:6px;font-size:14px
+}
+.control input[type="color"]{width:46px;height:38px;padding:2px;border-radius:6px;border:1px solid #ddd}
+
+/* Buttons */
+.btn{background:var(--primary);color:#fff;border:none;padding:8px 12px;border-radius:8px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--primary);border:1px solid #ddd}
+
+/* Preview layout */
+.preview{flex:1;display:flex;flex-direction:column;min-height:100vh}
+.site-header{padding:18px 26px;border-bottom:1px solid #eee;background:linear-gradient(180deg, rgba(0,0,0,0.02), transparent)}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.branding .site-title{margin:0;font-size:20px;color:var(--primary)}
+.branding .site-tagline{margin:2px 0 0;color:#666;font-size:13px}
+
+/* header image */
+.header-image-wrap{width:120px;height:60px;overflow:hidden;border-radius:8px;background:#f6f6f6;display:flex;align-items:center;justify-content:center}
+.header-image{max-width:100%;max-height:100%;display:block;object-fit:cover}
+
+/* content + sidebar */
+.content-area{display:flex;gap:20px;padding:24px}
+.content{flex:1;background:rgba(0,0,0,0.02);padding:18px;border-radius:8px}
+.sidebar{width:260px;background:#fafafa;padding:14px;border-radius:8px;border:1px solid #eee}
+
+/* footer */
+.site-footer{margin-top:auto;padding:14px 24px;border-top:1px solid #eee;font-size:13px;color:#666}
+
+/* small screens */
+@media (max-width:880px){
+  .customizer-app{flex-direction:column}
+  .controls{width:100%;border-right:none;border-bottom:1px solid #eee}
+  .content-area{flex-direction:column}
+  .sidebar{width:100%}
+}
